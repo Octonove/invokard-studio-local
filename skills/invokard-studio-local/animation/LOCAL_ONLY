@@ -1,0 +1,1 @@
+This copy of the animation engine never uses the network: fonts come only from fonts/ and no browser or remote video is downloaded.

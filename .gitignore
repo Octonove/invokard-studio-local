@@ -1,0 +1,10 @@
+node_modules/
+.invokard/
+__pycache__/
+*.pyc
+work/
+**/frames/
+**/review/
+*.f.png
+.DS_Store
+Thumbs.db
