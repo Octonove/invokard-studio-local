@@ -12,7 +12,7 @@ shapes, charts, 3D, physics. A reel can use both:
 
 Props for the composition go in props={...}. The animation project is a folder with src/index.jsx (registerRoot + one
 <Composition> per animation), an optional public/ for its files, and a package.json (see references/animation.md).
-Needs Node.js 18+ and, once, `npm install` inside skills/invokard-studio/animation.
+Needs Node.js 18+ and, once, `npm install` inside skills/invokard-studio-local/animation.
 """
 import json
 import os
