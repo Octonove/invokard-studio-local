@@ -17,7 +17,7 @@ sent anywhere while it works. MIT.
 Each style also takes your own logo and product photos (PNG, JPG, WebP or SVG): printed on card, modelled in clay,
 bent in neon tubes or painted ([demo](examples/styles/pictures/)).
 
-[Watch the paper harbour at full size](https://invokard.com/demos/paper) · [Render it from the included source](examples/styles/paper/)
+[Watch the paper harbour at full size](https://nomteck.com/demos/paper) · [Render it from the included source](examples/styles/paper/)
 
 | Montage + animation, from one script | Your first reel, with no outside media |
 |:---:|:---:|
